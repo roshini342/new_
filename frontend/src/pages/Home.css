@@ -1,0 +1,470 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Container */
+.home-container {
+  width: 100%;
+  overflow-x: hidden;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  background: white;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.05);
+  position: sticky; /* stays visible while scrolling */
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #2b2b2b;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #007bff;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoutBtn {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.logoutBtn:hover {
+  background: #e63946;
+}
+
+.hero {
+  position: relative;
+  height: 90vh;
+  background-image: url("/public/home.jpg"); /* from public folder */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  
+  color: rgb(251, 248, 248);
+  padding: 0 20px;
+  z-index: 1;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(1, 1, 1, 0.4); /* dark overlay, adjust 0.4 = opacity */
+  z-index: -1;
+}
+
+
+.hero-content h1 {
+  font-size: 5rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.primary-btn {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.secondary-btn {
+  background: white;
+  color: #ff6b6b;
+  border: 2px solid #ff6b6b;
+  padding: 10px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.primary-btn:hover {
+  background: #ff4c4c;
+}
+
+.secondary-btn:hover {
+  background: #ff6b6b;
+  color: white;
+}
+
+/* About */
+.about {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+}
+/* Perks Section */
+.perks {
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+}
+.perks-subtitle {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  color: #4a4a4a;
+}
+.perks-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.perks-desc {
+  color: #666;
+  margin-top: 8px;
+  margin-bottom: 40px;
+}
+.perks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+.perk img {
+  width: 50px;
+  height: 50px;
+}
+.perk h3 {
+  margin-top: 15px;
+  font-size: 1.2rem;
+}
+.perk-line {
+  width: 40px;
+  height: 3px;
+  background: #0d4633;
+  margin: 8px auto;
+}
+.perk p {
+  color: #666;
+  font-size: 0.95rem;
+}.benefits-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 60px 10%;
+  background: #fdfaf4;
+}
+
+.benefits-label {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.benefits-content h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.benefits-content h4 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.benefits-content p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.benefits-list li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+.explore-more {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.explore-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #007bff;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: #0056b3;
+}
+
+.check {
+  color: green;
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.learn-more-btn {
+  background: #194d34;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.benefits-image img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Stats section */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+  padding: 40px 10%;
+  gap: 20px;
+}
+
+.stats-section h3 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.stats-section p {
+  color: #555;
+}
+
+@media (max-width: 900px) {
+  .benefits-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .stats-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Vacancies Section */
+.vacancies {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+.vacancies-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.vacancies-subtitle {
+  margin: 8px 0 40px;
+  color: #555;
+}
+/* Force 3-per-row vacancy grid (put at the very bottom of Home.css) */
+.vacancy-grid,
+.vacancies-grid,
+.vacancy-section .vacancies-grid,
+#vacancies .vacancies-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important; /* 3 columns */
+  gap: 24px !important;
+
+  width: 90%;
+  box-sizing: border-box;
+}
+
+/* Ensure each card fills its grid cell */
+.vacancy-card,
+.vacancy-card * {
+  box-sizing: border-box;
+}
+.vacancy-card {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* Responsive: 2 columns on medium screens, 1 on small */
+@media (max-width: 992px) {
+  .vacancy-grid,
+  .vacancies-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 600px) {
+  .vacancy-grid,
+  .vacancies-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.vacancy-card {
+  background: white;
+  border: 1px solid #eee;
+  padding: 20px;
+  text-align: left;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+.vacancy-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.vacancy-card img {
+  width: 40px;
+  margin-bottom: 10px;
+}
+.vacancy-count {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  color: #777;
+}
+.vacancy-card h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 5px 0;
+}
+.vacancy-desc {
+  font-size: 0.95rem;
+  color: #555;
+}
+.vacancy-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #004f3c;
+  font-weight: bold;
+  text-decoration: none;
+}
+.vacancy-link:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  background-color: #0d1b2a;
+  color: white;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 180px;
+}
+
+.footer-section h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #00d4ff;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+.footer-section ul li:hover {
+  text-decoration: underline;
+}
+
+.social p {
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #334;
+  padding-top: 15px;
+  font-size: 14px;
+}
